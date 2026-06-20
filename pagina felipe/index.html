@@ -1,0 +1,1690 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="UPTEC Elevadores: manutenção, modernização e instalação de elevadores em Salvador e em todo o estado da Bahia. Engenharia responsável, ART em todos os serviços, RAT com foto e plantão 24h com atendimento em até 30 minutos. Habilitada para licitações públicas.">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="UPTEC Elevadores: engenharia, segurança e transparência">
+  <meta property="og:description"
+    content="Manutenção, modernização e instalação de elevadores em Salvador e Bahia. RAT com foto, ART em todos os serviços e emergência 24h em até 30 minutos.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://uptecelevadores.com">
+  <meta name="theme-color" content="#070b18">
+  <title>UPTEC Elevadores: Manutenção, Modernização e Instalação em Salvador/BA</title>
+
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23d8b15a' stroke-width='2'%3E%3Crect x='6' y='2' width='12' height='3' rx='1'/%3E%3Crect x='6' y='10' width='12' height='4' rx='1'/%3E%3Crect x='6' y='19' width='12' height='3' rx='1'/%3E%3Crect x='3' y='5' width='3' height='14' rx='1'/%3E%3Crect x='18' y='5' width='3' height='14' rx='1'/%3E%3C/svg%3E"
+    type="image/svg+xml">
+
+  <!-- Fonts: Clash Display (display) + Satoshi (body) + DM Mono (data) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@600,700&f[]=satoshi@400,500,700&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Form depends on tokens.css variables -->
+  <link rel="stylesheet" href="tokens.css">
+  <!-- Custom cinematic + light-break layer -->
+  <link rel="stylesheet" href="theme.css">
+  <!-- Conversational form, restyled for the dark modal -->
+  <link rel="stylesheet" href="form.css">
+
+  <!-- Tailwind Play CDN + config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            bg: '#070b18',
+            surface: '#0b1226',
+            surface2: '#111a31',
+            cream: '#f5f1e8',
+            cream2: '#fbf8f2',
+            gold: '#d8b15a',
+            'gold-soft': '#e7cd92',
+            'gold-deep': '#b8923f',
+            orange: '#f97316',
+            glow: '#2554c7',
+            ink: 'rgba(255,255,255,0.70)',
+            'ink-dark': '#161616',
+          },
+          fontFamily: {
+            display: ['"Clash Display"', 'system-ui', 'sans-serif'],
+            body: ['Satoshi', 'system-ui', 'sans-serif'],
+            mono: ['"DM Mono"', 'ui-monospace', 'monospace'],
+          },
+          maxWidth: { shell: '1240px' },
+        }
+      }
+    }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "UPTEC Elevadores Ltda.",
+    "description": "Manutenção, modernização e instalação de elevadores em Salvador e em todo o estado da Bahia. RAT com foto, ART em todos os serviços e plantão 24h com atendimento em até 30 minutos.",
+    "telephone": "+55-71-99652-6835",
+    "email": "contato@uptecelevadores.com",
+    "url": "https://uptecelevadores.com",
+    "taxID": "64.753.094/0001-52",
+    "areaServed": "Bahia, Brasil",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Tancredo Neves, 3343, Bloco B, Sala 1009/10, Caminho das Árvores",
+      "addressLocality": "Salvador",
+      "addressRegion": "BA",
+      "postalCode": "41820-021",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+      "opens": "00:00",
+      "closes": "23:59"
+    }
+  }
+  </script>
+</head>
+
+<body class="font-body antialiased">
+
+  <a href="#main" class="skip-to-content">Ir para o conteúdo</a>
+
+  <!-- Layered cinematic background (dark sections sit above it; light sections cover it) -->
+  <div class="site-bg" aria-hidden="true">
+    <div class="site-bg__mesh"></div>
+    <div class="site-bg__grid"></div>
+    <div class="site-bg__grain"></div>
+  </div>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+
+  <!-- ============================================================ NAV (shared, technological floating pill) ============================================================ -->
+  <header id="site-nav" class="site-nav" aria-label="Navegação principal">
+    <div class="site-nav__pill">
+      <a href="#home" data-page="home" class="site-nav__brand" aria-label="UPTEC Elevadores, início">
+        <img src="images/logo-uptec-t.png" alt="" class="site-nav__logo" width="40" height="40">
+        <span class="site-nav__wordmark">
+          <span class="site-nav__name">UPTEC</span>
+          <span class="site-nav__tagline">Elevadores</span>
+        </span>
+      </a>
+
+      <nav class="site-nav__links" aria-label="Seções">
+        <a href="#home" data-page="home" class="nav-link">Início</a>
+        <a href="#servicos" data-page="servicos" class="nav-link">Serviços</a>
+        <a href="#licitacoes" data-page="licitacoes" class="nav-link">Licitações</a>
+        <a href="#condominios" data-page="condominios" class="nav-link">Condomínios</a>
+        <a href="#elevadores" data-page="elevadores" class="nav-link">Elevadores</a>
+      </nav>
+
+      <div class="site-nav__actions">
+        <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+          target="_blank" rel="noopener noreferrer" class="btn-emergency btn-sm" title="Emergência 24h via WhatsApp">
+          <span class="emergency-dot" aria-hidden="true"></span>
+          Emergência 24h
+        </a>
+        <button type="button" class="btn-gold btn-sm" data-open-quote>Solicitar orçamento</button>
+        <button type="button" class="nav-burger" id="nav-burger" aria-label="Abrir menu" aria-expanded="false"
+          aria-controls="mobile-drawer">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer (shared) -->
+  <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__links" aria-label="Menu mobile">
+      <a href="#home" data-page="home">Início</a>
+      <a href="#servicos" data-page="servicos">Serviços</a>
+      <a href="#licitacoes" data-page="licitacoes">Licitações</a>
+      <a href="#condominios" data-page="condominios">Condomínios</a>
+      <a href="#elevadores" data-page="elevadores">Elevadores</a>
+      <a href="#contato" data-page="contato">Contato</a>
+    </nav>
+    <div class="mobile-drawer__cta">
+      <button type="button" class="btn-gold w-full justify-center" data-open-quote>Solicitar orçamento</button>
+      <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+        target="_blank" rel="noopener noreferrer" class="btn-emergency w-full justify-center">
+        <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h</a>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================================================
+         PAGE: HOME  (alternating dark <-> light rhythm)
+         Hero DARK -> trust LIGHT -> diferenciais DARK -> servicos LIGHT
+         -> numeros DARK (counters) -> quem somos LIGHT -> case DARK
+         -> CTA gold/dark -> (shared footer DARK)
+         ============================================================ -->
+    <div id="page-home" class="page">
+
+      <!-- HERO (DARK) -->
+      <section class="hero panel panel--dark" id="hero">
+        <!-- intentional clean blueprint shaft on the right (no glitchy hairlines) -->
+        <div class="hero__shaft anim-parallax" data-speed="5" aria-hidden="true">
+          <div class="illus-panel illus-panel--photo">
+            <img src="images/uptec-cabine.png" alt="Cabine de elevador moderna em aço escovado com iluminação dourada">
+          </div>
+        </div>
+
+        <div class="hero__inner mx-auto max-w-shell px-6 lg:px-10">
+          <p class="kicker hero__kicker">
+            <span class="kicker-tick" aria-hidden="true"></span>
+            Engenharia responsável <span class="kicker-sep">/</span> CREA-BA 0010441166
+          </p>
+
+          <h1 class="hero__title">
+            Elevadores com engenharia, segurança <span class="hero__gold">e transparência.</span>
+          </h1>
+
+          <p class="hero__lead">
+            Manutenção, modernização e instalação de elevadores em Salvador e em todo o estado da Bahia. Cada serviço
+            comprovado em relatório técnico (RAT) com foto, data e histórico, e plantão 24h com atendimento em até 30
+            minutos.
+          </p>
+
+          <div class="hero__actions">
+            <button type="button" class="btn-gold btn-lg btn-magnetic" data-open-quote>
+              Solicitar orçamento
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </button>
+            <a href="#servicos" data-page="servicos" class="btn-ghost">Ver serviços</a>
+          </div>
+
+          <dl class="hero__facts">
+            <div><dt>Plantao</dt><dd>24h <span>/ 365 dias</span></dd></div>
+            <div><dt>Resposta</dt><dd>30 <span>min</span></dd></div>
+            <div><dt>Garantia</dt><dd>365 <span>dias</span></dd></div>
+          </dl>
+        </div>
+
+        <a href="#diferenciais" class="hero__scroll" aria-label="Rolar para baixo">
+          <span class="hero__scroll-line"></span>
+          <span class="hero__scroll-text">scroll</span>
+        </a>
+      </section>
+
+      <!-- BRAND MARQUEE (DARK, infinite) -->
+      <section class="marquee-band panel--dark" aria-label="Marcas que atendemos">
+        <div class="marquee">
+          <div class="marquee__track">
+            <span class="marquee__item is-gold">Thyssen</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item">Atlas Schindler</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item">Otis</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item">Schindler</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item">Orona</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item">Villares</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item is-gold" aria-hidden="true">Thyssen</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item" aria-hidden="true">Atlas Schindler</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item" aria-hidden="true">Otis</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item" aria-hidden="true">Schindler</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item" aria-hidden="true">Orona</span><span class="marquee__dot" aria-hidden="true"></span>
+            <span class="marquee__item" aria-hidden="true">Villares</span><span class="marquee__dot" aria-hidden="true"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRUST STRIP (LIGHT) -->
+      <section class="panel panel--light trust-light" aria-label="Diferenciais de confiança">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <ul class="trust-light__row" data-reveal>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg>RAT com foto, data e histórico</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="images/icons.svg#ic-emergencia"></use></svg>Emergência em até 30 min</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="images/icons.svg#ic-art"></use></svg>ART em todos os serviços</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Garantia de 365 dias</li>
+            <li><svg width="20" height="20" aria-hidden="true"><use href="images/icons.svg#ic-modernizacao"></use></svg>Multi-marcas: Thyssen, Atlas, Otis</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- DIFERENCIAIS (DARK) -->
+      <section class="section panel panel--dark" id="diferenciais">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Por que a UPTEC</p>
+            <h2 class="section-title">O que separa engenharia<br>de manutenção de fachada.</h2>
+          </div>
+
+          <div class="diff-grid">
+            <article class="diff-card diff-card--lead" data-reveal>
+              <span class="ghost-num" aria-hidden="true">01</span>
+              <svg class="diff-icon" width="52" height="52" aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg>
+              <h3>RAT com foto, data e histórico</h3>
+              <p>Todo atendimento é documentado e enviado por e-mail e WhatsApp. Você vê exatamente o que foi feito no seu
+                elevador, com prova fotografica antes e depois.</p>
+              <span class="diff-tag">Transparência total</span>
+            </article>
+
+            <article class="diff-card" data-reveal>
+              <span class="ghost-num" aria-hidden="true">02</span>
+              <svg class="diff-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-emergencia"></use></svg>
+              <h3>Emergência em 30 minutos</h3>
+              <p>Plantão técnico 24h, 365 dias por ano. Quando o elevador para, a engenharia chega rápido.</p>
+            </article>
+
+            <article class="diff-card" data-reveal>
+              <span class="ghost-num" aria-hidden="true">03</span>
+              <svg class="diff-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-art"></use></svg>
+              <h3>Engenharia mais ART</h3>
+              <p>Responsabilidade técnica assinada por engenheiro mecânico registrado no CREA-BA em cada serviço executado.</p>
+            </article>
+
+            <article class="diff-card diff-card--wide" data-reveal>
+              <span class="ghost-num" aria-hidden="true">04</span>
+              <svg class="diff-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-modernizacao"></use></svg>
+              <h3>Multi-marcas, sem amarração de fabricante</h3>
+              <p>Atendemos Thyssen, Atlas, Otis, Schindler, Orona e outras marcas. Equipe certificada em NR-10, NR-12,
+                NR-33 e NR-35, com garantia de 365 dias nos serviços executados.</p>
+              <ul class="diff-pills">
+                <li>NR-10</li><li>NR-12</li><li>NR-33</li><li>NR-35</li><li>Garantia 365 dias</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICOS (LIGHT) -->
+      <section class="section panel panel--light" id="servicos-overview">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head section-head--split" data-reveal>
+            <div>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>O que fazemos</p>
+              <h2 class="section-title">Soluções completas<br>em elevadores.</h2>
+            </div>
+            <p class="section-head__note">Engenharia aplicada em cada visita, em conformidade total com as normas ABNT e
+              NR. Da manutenção preventiva à instalação de elevadores novos.</p>
+          </div>
+
+          <div class="srv-grid">
+            <article class="srv-card srv-card--tall" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">01</span>
+                <svg class="srv-icon" width="48" height="48" aria-hidden="true"><use href="images/icons.svg#ic-preventiva"></use></svg>
+              </div>
+              <h3>Manutenção Preventiva</h3>
+              <p>12 visitas anuais e 27 itens críticos inspecionados conforme ABNT NBR 16083. Relatório fotográfico (RAT)
+                ao fim de cada visita.</p>
+              <button type="button" class="link-arrow" data-open-quote>Solicitar orçamento
+                <svg width="14" height="14" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </button>
+            </article>
+
+            <article class="srv-card" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">02</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-corretiva"></use></svg>
+              </div>
+              <h3>Manutenção Corretiva</h3>
+              <p>Diagnóstico técnico, peças certificadas e ART emitida. Garantia de 365 dias nos serviços executados.</p>
+            </article>
+
+            <article class="srv-card srv-card--emergency" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">03</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-emergencia"></use></svg>
+              </div>
+              <h3>Atendimento Emergencial 24h</h3>
+              <p>30 minutos para chegar, 365 dias por ano. Diagnóstico imediato e RAT no mesmo dia, inclusive em casos com
+                pessoas presas.</p>
+              <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+                target="_blank" rel="noopener noreferrer" class="link-arrow link-arrow--orange">Chamar plantão
+                <svg width="14" height="14" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </a>
+            </article>
+
+            <article class="srv-card srv-card--wide" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">04</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-modernizacao"></use></svg>
+              </div>
+              <h3>Modernização</h3>
+              <p>Comando microprocessado, operadores automáticos e adequação às ABNT NBR 16858-1 e 16858-2, sem troca da
+                estrutura do poço. Mais eficiência energética, menos chamados.</p>
+            </article>
+
+            <article class="srv-card" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">05</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-instalacao"></use></svg>
+              </div>
+              <h3>Instalação de Elevadores Novos</h3>
+              <p>Linha própria UPTEC, em parceria com a STEP. Projeto por engenheiro, ART de instalação e treinamento da
+                equipe do cliente.</p>
+            </article>
+
+            <article class="srv-card" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">06</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-vistoria"></use></svg>
+              </div>
+              <h3>Vistoria Técnica e Laudos</h3>
+              <p>Laudo assinado por engenheiro mecânico para compra, venda, fiscalização ou troca de empresa, com
+                recomendações priorizadas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- NUMEROS (DARK, animated counters) -->
+      <section class="section panel panel--dark counters" id="numeros">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>A UPTEC em números</p>
+            <h2 class="section-title">Engenharia que se<br>mede por resultado.</h2>
+          </div>
+
+          <div class="counters-grid">
+            <div class="counter" data-reveal>
+              <span class="counter__num" data-count="3" data-suffix="">0</span>
+              <span class="counter__label">Anos de engenharia</span>
+            </div>
+            <div class="counter" data-reveal>
+              <span class="counter__num" data-count="100" data-suffix="+">0</span>
+              <span class="counter__label">Equipamentos sob contrato</span>
+            </div>
+            <div class="counter" data-reveal>
+              <span class="counter__num" data-count="30" data-suffix=" min">0</span>
+              <span class="counter__label">Tempo de resposta</span>
+            </div>
+            <div class="counter" data-reveal>
+              <span class="counter__num" data-count="365" data-suffix=" dias">0</span>
+              <span class="counter__label">Plantao por ano</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUEM SOMOS (LIGHT) -->
+      <section class="section panel panel--light" id="empresa">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="about">
+            <div class="about__copy" data-reveal>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Quem somos</p>
+              <h2 class="section-title">Nascemos de uma inconformidade com a manutenção de fachada.</h2>
+              <p class="about__p">A UPTEC Elevadores nasceu da indignação do nosso fundador, Luis Felipe Cordeiro, com uma
+                realidade que se repetia no mercado: visitas técnicas de 30 minutos sem manutenção real, sem relatório, sem
+                foto, sem histórico, e segurança comprometida.</p>
+              <p class="about__p">Há cerca de 3 anos, o que começou como MEI se consolidou como UPTEC ELEVADORES LTDA, com
+                sócios, engenheiros responsáveis e estrutura técnica completa. Nossa missão é inegociável: manutenção de
+                verdade, com relatório fotográfico em cada atendimento, equipe equipada, normas cumpridas e transparência
+                total.</p>
+
+              <div class="mvv">
+                <div class="mvv__item">
+                  <span class="mvv__k">Missão</span>
+                  <p>Garantir segurança, eficiência e transparência em cada elevador que cuidamos.</p>
+                </div>
+                <div class="mvv__item">
+                  <span class="mvv__k">Visão</span>
+                  <p>Ser referência no Brasil em manutenção e modernização de elevadores com padrão de engenharia.</p>
+                </div>
+                <div class="mvv__item">
+                  <span class="mvv__k">Valores</span>
+                  <p>Integridade técnica, segurança em primeiro lugar, transparência operacional e atendimento humano.</p>
+                </div>
+              </div>
+
+              <button type="button" class="btn-gold btn-magnetic" data-open-quote>Falar com a engenharia
+                <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </button>
+            </div>
+
+            <aside class="about__side" data-reveal>
+              <figure class="illus-panel illus-panel--light illus-panel--photo anim-parallax" data-speed="-4">
+                <img src="images/uptec-tecnico.png" alt="Técnico da UPTEC inspecionando o quadro de comando na casa de máquinas">
+              </figure>
+
+              <div class="founder-card founder-card--light">
+                <span class="founder-mark" aria-hidden="true">LC</span>
+                <p class="founder-quote">Fazer manutenção de verdade, com relatório fotográfico em cada atendimento e
+                  transparência total para o cliente.</p>
+                <div class="founder-meta">
+                  <strong>Luis Felipe Cordeiro</strong>
+                  <span>Fundador, UPTEC Elevadores</span>
+                </div>
+              </div>
+
+              <div class="eng-cards">
+                <div class="eng-card eng-card--light">
+                  <span class="eng-card__role">Responsável Técnico</span>
+                  <strong>Eng. Mec. Milton Jesus dos Santos</strong>
+                  <span class="eng-card__crea">CREA-BA 3000129974</span>
+                </div>
+                <div class="eng-card eng-card--light">
+                  <span class="eng-card__role">Engenheira Responsável</span>
+                  <strong>Eng. Mec. Gilva Teixeira dos Santos</strong>
+                  <span class="eng-card__crea">CREA-BA 3000129975</span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASE THYSSEN SUR (DARK) -->
+      <section class="section panel panel--dark case" id="case">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Case real</p>
+            <h2 class="section-title">3 elevadores Thyssen Sur,<br>15 paradas, fabricados em 2001.</h2>
+            <p class="section-head__note section-head__note--full">Quando a UPTEC chegou, encontrou um cenário crítico:
+              quadros de comando com oxidação acelerada, 3 mm de poeira acumulada em placas eletrônicas com risco grave de
+              incêndio, cabos de tração desfiados e desiguais, vazamento de óleo no motor e elevadores interditados pela
+              falta de manutenção da empresa anterior.</p>
+          </div>
+
+          <div class="case__grid">
+            <div class="case__visual" data-reveal>
+              <figure class="illus-panel illus-panel--wide illus-panel--photo anim-parallax" data-speed="-5">
+                <img src="images/uptec-quadro.png" alt="Quadro de comando antes e depois da modernização UPTEC">
+                <figcaption>Antes e depois do quadro de comando</figcaption>
+              </figure>
+            </div>
+
+            <div class="case__body" data-reveal>
+              <p class="case__lead">Em 5 dias úteis (28/05 a 01/06/2026), a equipe executou:</p>
+              <ul class="case__list">
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Limpeza técnica com contact cleaner e pincéis antiestáticos</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Parametrização completa do comando MCBRV</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Equalização de cabos com tensiômetro digital</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Substituição de cabos certificados no Elevador 01</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Reaperto de bornes, contatores e barramentos</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Procedimento LOTO (Lockout/Tagout) conforme NR-10</li>
+              </ul>
+
+              <div class="case__results">
+                <div class="case__stat">
+                  <span class="case__stat-num">-70<span>%</span></span>
+                  <span class="case__stat-label">Ruído mecânico</span>
+                </div>
+                <div class="case__stat">
+                  <span class="case__stat-num case__stat-num--ok">Liberado</span>
+                  <span class="case__stat-label">Elevador 02, tecnicamente</span>
+                </div>
+              </div>
+
+              <p class="case__note">Relatório fotográfico antes e depois entregue ao cliente. Esse é o padrão UPTEC, e é
+                esse padrão que levamos para o seu condomínio.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA BAND (GOLD on DARK) -->
+      <section class="cta-band panel panel--dark" id="cta">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="cta-band__inner" data-reveal>
+            <div class="cta-band__shaft" aria-hidden="true"></div>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Pronto quando você estiver</p>
+            <h2 class="cta-band__title">Pronto para uma manutenção<br>de <span class="hero__gold">verdade?</span></h2>
+            <p class="cta-band__sub">Nossa engenharia responde rápido. Emergência 24h com atendimento em até 30 minutos.</p>
+            <div class="cta-band__actions">
+              <button type="button" class="btn-gold btn-lg btn-magnetic" data-open-quote>Solicitar orçamento
+                <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </button>
+              <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+                target="_blank" rel="noopener noreferrer" class="btn-emergency btn-lg">
+                <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+    <!-- /page-home -->
+
+
+    <!-- ============================================================
+         PAGE: LICITACOES  (full habilitacao content, alternating panels)
+         inner-hero DARK -> identificacao LIGHT -> documentacao DARK
+         -> capacidade tecnica LIGHT -> por que DARK -> contato GOLD/DARK
+         ============================================================ -->
+    <div id="page-licitacoes" class="page">
+
+      <!-- INNER HERO (DARK) -->
+      <section class="inner-hero panel panel--dark">
+        <div class="inner-hero__shaft anim-parallax" data-speed="5" aria-hidden="true">
+          <div class="illus-panel"><img src="images/illus-building.svg" alt=""></div>
+        </div>
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <nav class="breadcrumb" aria-label="Trilha de navegação">
+            <a href="#home" data-page="home">Início</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span class="breadcrumb-current">Licitações</span>
+          </nav>
+          <p class="kicker" data-reveal><span class="kicker-tick" aria-hidden="true"></span>Órgãos públicos</p>
+          <h1 class="inner-hero__title" data-reveal>Habilitação para<br>licitações públicas.</h1>
+          <p class="inner-hero__lead" data-reveal>A UPTEC ELEVADORES atende órgãos públicos com documentação completa,
+            ART emitida e padrão de execução comprovado em relatório técnico. Atuamos em pregões eletrônicos,
+            presenciais, concorrências e dispensas em todo o território nacional.</p>
+          <ul class="licit__pills" data-reveal>
+            <li>CREA-BA 0010441166</li>
+            <li>CAT e CAT-A</li>
+            <li>Atestados (inclui CREMEB)</li>
+            <li>ART por contrato</li>
+          </ul>
+          <div class="inner-hero__actions" data-reveal>
+            <a href="mailto:licitacoes@uptecelevadores.com" class="btn-gold btn-magnetic">Falar com licitações
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </a>
+            <button type="button" class="btn-ghost" data-open-quote>Solicitar orçamento</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTRO + IDENTIFICACAO (LIGHT) -->
+      <section class="section panel panel--light" id="lic-identificacao">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Quem somos no edital</p>
+            <h2 class="section-title">Identificação da empresa.</h2>
+          </div>
+
+          <div class="licit-intro" data-reveal>
+            <p>A UPTEC ELEVADORES LTDA está habilitada para participar de licitações públicas (pregões eletrônicos,
+              presenciais, concorrências e dispensas) em todo o território nacional, com documentação fiscal, técnica e
+              jurídica regular.</p>
+            <p>Atuamos junto a órgãos federais, estaduais e municipais, conselhos profissionais, autarquias, fundações,
+              hospitais públicos, universidades e tribunais. Nosso forte é executar com excelência aquilo que está em
+              edital, sem improviso, sem atraso e sem maquiagem técnica. Cada serviço termina com ART, RAT fotográfico e
+              laudo assinado por engenheiro mecânico.</p>
+          </div>
+
+          <div class="ident-grid" data-reveal>
+            <div class="ident-cell">
+              <div class="ident-cell__k">Razão Social</div>
+              <div class="ident-cell__v">UPTEC Elevadores Ltda.</div>
+            </div>
+            <div class="ident-cell">
+              <div class="ident-cell__k">CNPJ</div>
+              <div class="ident-cell__v ident-cell__v--mono">64.753.094/0001-52</div>
+            </div>
+            <div class="ident-cell">
+              <div class="ident-cell__k">CREA-BA (Pessoa Jurídica)</div>
+              <div class="ident-cell__v ident-cell__v--mono">0010441166</div>
+            </div>
+            <div class="ident-cell">
+              <div class="ident-cell__k">Inscrição Estadual</div>
+              <div class="ident-cell__v ident-cell__v--mono">240.839.293</div>
+            </div>
+            <div class="ident-cell">
+              <div class="ident-cell__k">Inscrição Municipal (CGA)</div>
+              <div class="ident-cell__v ident-cell__v--mono">01.065.655/0001-83</div>
+            </div>
+            <div class="ident-cell">
+              <div class="ident-cell__k">Endereço</div>
+              <div class="ident-cell__v">Av. Tancredo Neves, 3343, Bloco B, Sala 1009/10<br>Caminho das Árvores, Salvador, BA, CEP 41.820-021</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DOCUMENTACAO DE HABILITACAO (DARK) -->
+      <section class="section panel panel--dark" id="lic-documentos">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Habilitação</p>
+            <h2 class="section-title">Documentação de habilitação<br>disponível.</h2>
+            <p class="section-head__note section-head__note--full">Documentação jurídica, fiscal, econômico-financeira e
+              técnica regular, pronta para envio em até 24h.</p>
+          </div>
+
+          <div class="doc-groups">
+            <!-- Juridica -->
+            <div class="doc-group" data-reveal>
+              <h3 class="doc-group__title"><span class="doc-group__idx">01</span>Habilitação Jurídica</h3>
+              <ul class="doc-list">
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg>
+                  <span class="doc-item__name">Contrato Social consolidado e alterações</span>
+                  <span class="badge badge-brand"><span class="badge-dot"></span>Disponivel</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg>
+                  <span class="doc-item__name">Cartão CNPJ atualizado, documentos dos sócios e procurações</span>
+                  <span class="badge badge-brand"><span class="badge-dot"></span>Disponivel</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Fiscal / Trabalhista -->
+            <div class="doc-group" data-reveal>
+              <h3 class="doc-group__title"><span class="doc-group__idx">02</span>Regularidade Fiscal e Trabalhista</h3>
+              <ul class="doc-list">
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+                  <span class="doc-item__name">CND Federal (Receita Federal e PGFN)</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Vigente</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+                  <span class="doc-item__name">Certidão Negativa Estadual (SEFAZ-BA)</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Vigente</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+                  <span class="doc-item__name">Certidão Negativa Municipal (Salvador)</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Vigente</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+                  <span class="doc-item__name">CNDT, Debitos Trabalhistas (TST)</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Vigente</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+                  <span class="doc-item__name">Regularidade do FGTS (CRF-CAIXA)</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Vigente</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Economico-Financeira -->
+            <div class="doc-group" data-reveal>
+              <h3 class="doc-group__title"><span class="doc-group__idx">03</span>Qualificação Econômico-Financeira</h3>
+              <ul class="doc-list">
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-vistoria"></use></svg>
+                  <span class="doc-item__name">Balanço Patrimonial registrado, DRE e índices LG, SG, LC</span>
+                  <span class="badge badge-brand"><span class="badge-dot"></span>Disponivel</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+                  <span class="doc-item__name">Certidão Negativa de Falência e Concordata</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Vigente</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Tecnica -->
+            <div class="doc-group" data-reveal>
+              <h3 class="doc-group__title"><span class="doc-group__idx">04</span>Qualificação Técnica</h3>
+              <ul class="doc-list">
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-art"></use></svg>
+                  <span class="doc-item__name">Registro no CREA-BA n° 0010441166 (Pessoa Jurídica)</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Ativo</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-art"></use></svg>
+                  <span class="doc-item__name">CAT e CAT-A (manutenção, modernização e instalação)</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Emitido</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-art"></use></svg>
+                  <span class="doc-item__name">Atestados de Capacidade Técnica (inclui CREMEB) e CAO quando aplicável</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Emitido</span>
+                </li>
+                <li class="doc-item">
+                  <svg class="doc-item__ic" width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-art"></use></svg>
+                  <span class="doc-item__name">ART (Anotação de Responsabilidade Técnica) por contrato</span>
+                  <span class="badge badge-success"><span class="badge-dot"></span>Emitida</span>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Certificacoes -->
+            <div class="doc-group" data-reveal>
+              <h3 class="doc-group__title"><span class="doc-group__idx">05</span>Certificações da Equipe</h3>
+              <ul class="cert-pills">
+                <li>NR-10</li>
+                <li>NR-12</li>
+                <li>NR-33</li>
+                <li>NR-35</li>
+                <li>Reciclagem em dia</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CAPACIDADE TECNICA (LIGHT) -->
+      <section class="section panel panel--light" id="lic-tecnica">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Engenharia responsável</p>
+            <h2 class="section-title">Capacidade técnica.</h2>
+            <p class="section-head__note section-head__note--full">Engenheiros responsáveis vinculados e registrados no
+              CREA-BA, atuando em campo, não apenas no contrato.</p>
+          </div>
+
+          <div class="eng-cards eng-cards--lic" data-reveal>
+            <div class="eng-card eng-card--light">
+              <span class="eng-card__role">Responsável Técnico</span>
+              <strong>Eng. Mecânico Milton Jesus dos Santos</strong>
+              <span class="eng-card__crea">CREA-BA n° 3000129974</span>
+            </div>
+            <div class="eng-card eng-card--light">
+              <span class="eng-card__role">Engenheira Responsável</span>
+              <strong>Eng. Mecânica Gilva Teixeira dos Santos</strong>
+              <span class="eng-card__crea">CREA-BA n° 3000129975</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- POR QUE A UPTEC (DARK) -->
+      <section class="section panel panel--dark" id="lic-porque">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Diferencial no certame</p>
+            <h2 class="section-title">Por que escolher a UPTEC<br>em licitação.</h2>
+          </div>
+
+          <div class="porque-grid">
+            <div class="porque-item" data-reveal>
+              <svg width="22" height="22" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+              <span>Documentação completa e atualizada, pronta para enviar em até 24h</span>
+            </div>
+            <div class="porque-item" data-reveal>
+              <svg width="22" height="22" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+              <span>Equipe própria, sem terceirização disfarçada</span>
+            </div>
+            <div class="porque-item" data-reveal>
+              <svg width="22" height="22" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+              <span>Execução rastreada por RAT, fiscal recebe relatório em cada visita</span>
+            </div>
+            <div class="porque-item" data-reveal>
+              <svg width="22" height="22" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+              <span>Engenheiros responsáveis em campo, não apenas no contrato</span>
+            </div>
+            <div class="porque-item" data-reveal>
+              <svg width="22" height="22" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+              <span>Multi-marcas, atendemos qualquer parque de elevadores do órgão</span>
+            </div>
+            <div class="porque-item" data-reveal>
+              <svg width="22" height="22" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>
+              <span>Cumprimento de prazo, comprovado em atestados de capacidade técnica</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO PARA LICITACOES (GOLD/DARK) -->
+      <section class="cta-band panel panel--dark" id="lic-contato">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="cta-band__inner" data-reveal>
+            <div class="cta-band__shaft" aria-hidden="true"></div>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Contato comercial</p>
+            <h2 class="cta-band__title">Contato para<br><span class="hero__gold">licitações.</span></h2>
+            <p class="cta-band__sub">Comissão de Licitação ou Pregoeiro? Envie o edital que respondemos em até 24h com
+              proposta técnica e comercial completa.</p>
+            <div class="cta-band__actions">
+              <a href="mailto:licitacoes@uptecelevadores.com" class="btn-gold btn-lg btn-magnetic">
+                <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+                licitacoes@uptecelevadores.com
+              </a>
+              <a href="https://wa.me/5571996526835" target="_blank" rel="noopener noreferrer" class="btn-ghost btn-lg">(71) 99652-6835</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+    <!-- /page-licitacoes -->
+
+
+    <!-- ============================================================ STUB PAGES (to be filled next) ============================================================ -->
+    <div id="page-servicos" class="page">
+
+      <!-- INNER HERO (DARK) -->
+      <section class="inner-hero panel panel--dark">
+        <div class="inner-hero__shaft anim-parallax" data-speed="5" aria-hidden="true">
+          <div class="illus-panel"><img src="images/illus-engineering.svg" alt=""></div>
+        </div>
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <nav class="breadcrumb" aria-label="Trilha de navegação">
+            <a href="#home" data-page="home">Início</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span class="breadcrumb-current">Serviços</span>
+          </nav>
+          <p class="kicker" data-reveal><span class="kicker-tick" aria-hidden="true"></span>O que fazemos</p>
+          <h1 class="inner-hero__title" data-reveal>Engenharia aplicada<br>em cada visita.</h1>
+          <p class="inner-hero__lead" data-reveal>Da manutenção preventiva à instalação de elevadores novos, em
+            conformidade total com as normas ABNT e NR. Cada atendimento termina com relatório fotográfico (RAT) e ART
+            assinada por engenheiro mecânico registrado no CREA-BA.</p>
+          <ul class="licit__pills" data-reveal>
+            <li>12 visitas por ano</li>
+            <li>27 itens críticos</li>
+            <li>Emergência em 30 min</li>
+            <li>Garantia 365 dias</li>
+          </ul>
+          <div class="inner-hero__actions" data-reveal>
+            <button type="button" class="btn-gold btn-magnetic" data-open-quote>Solicitar orçamento
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </button>
+            <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+              target="_blank" rel="noopener noreferrer" class="btn-emergency">
+              <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- OS 6 SERVICOS (LIGHT, srv-grid) -->
+      <section class="section panel panel--light" id="srv-lista">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head section-head--split" data-reveal>
+            <div>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Soluções completas</p>
+              <h2 class="section-title">Seis serviços,<br>uma só engenharia.</h2>
+            </div>
+            <p class="section-head__note">Manutenção, modernização, instalação e laudos. Tudo documentado, tudo
+              assinado, sem improviso e sem manutenção de fachada.</p>
+          </div>
+
+          <div class="srv-grid">
+            <article class="srv-card srv-card--tall" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">01</span>
+                <svg class="srv-icon" width="48" height="48" aria-hidden="true"><use href="images/icons.svg#ic-preventiva"></use></svg>
+              </div>
+              <h3>Manutenção Preventiva</h3>
+              <p>12 visitas anuais e 27 itens críticos inspecionados em cada visita, conforme ABNT NBR 16083, com
+                relatório fotográfico (RAT) entregue ao síndico ou gestor responsável.</p>
+              <ul class="pill-set" style="margin-top:0.4rem">
+                <li>Cabos de aço (ISO 4309)</li>
+                <li>Limitador e freio</li>
+                <li>Quadros de comando</li>
+              </ul>
+              <button type="button" class="link-arrow" data-open-quote>Solicitar orçamento
+                <svg width="14" height="14" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </button>
+            </article>
+
+            <article class="srv-card" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">02</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-corretiva"></use></svg>
+              </div>
+              <h3>Manutenção Corretiva</h3>
+              <p>Diagnóstico técnico, reparo com peças certificadas e ART emitida. Troca de cabos, polias, freios,
+                contatores e recuperação de quadros de comando, com garantia de 365 dias nos serviços executados.</p>
+            </article>
+
+            <article class="srv-card srv-card--emergency" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">03</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-emergencia"></use></svg>
+              </div>
+              <h3>Atendimento Emergencial 24h</h3>
+              <p>30 minutos para chegar, 365 dias por ano. Plantão técnico com diagnóstico imediato e RAT no mesmo dia,
+                inclusive em casos com pessoas presas.</p>
+              <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+                target="_blank" rel="noopener noreferrer" class="link-arrow link-arrow--orange">Chamar plantão
+                <svg width="14" height="14" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </a>
+            </article>
+
+            <article class="srv-card srv-card--wide" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">04</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-modernizacao"></use></svg>
+              </div>
+              <h3>Modernização</h3>
+              <p>Comando microprocessado, operadores de porta automáticos, novas cabines e botoeiras, e adequação às ABNT
+                NBR 16858-1 e 16858-2, sem necessidade de trocar a estrutura do poço. Mais segurança, mais eficiência
+                energética e menos chamados.</p>
+            </article>
+
+            <article class="srv-card" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">05</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-instalacao"></use></svg>
+              </div>
+              <h3>Instalação de Elevadores Novos</h3>
+              <p>Linha própria UPTEC, fabricada em parceria com a STEP. Projeto por engenheiro, instalação conforme ABNT
+                NBR NM 207, ART de instalação e treinamento da equipe do cliente.</p>
+            </article>
+
+            <article class="srv-card" data-reveal>
+              <div class="srv-card__top">
+                <span class="srv-num">06</span>
+                <svg class="srv-icon" width="44" height="44" aria-hidden="true"><use href="images/icons.svg#ic-vistoria"></use></svg>
+              </div>
+              <h3>Vistoria Técnica e Laudos</h3>
+              <p>Laudo assinado por engenheiro mecânico para compra, venda, fiscalização ou troca de empresa, com
+                identificação de não conformidades NR-12 e ABNT e recomendações priorizadas (Plano A, B ou C).</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- DETALHE PREVENTIVA + EMERGENCIAL (DARK, srv-block) -->
+      <section class="section panel panel--dark" id="srv-detalhe">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="srv-block" data-reveal>
+            <div class="srv-block__head">
+              <span class="srv-chip"><svg aria-hidden="true"><use href="images/icons.svg#ic-preventiva"></use></svg></span>
+              <h2 class="srv-block__title">O que está incluído na preventiva</h2>
+            </div>
+            <p class="srv-block__lead">Cada uma das 12 visitas anuais cobre os componentes mecânicos, elétricos e de
+              segurança do equipamento, e termina com um relatório fotográfico do que foi feito.</p>
+            <div class="feature-box">
+              <ul class="check-list">
+                <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Inspeção de cabos de aço (ABNT NBR ISO 4309)</li>
+                <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Lubrificação de mancais e guias</li>
+                <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Reaperto de bornes, contatores e barramentos</li>
+                <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Teste anual de limitador e freio de segurança (paraquedas)</li>
+                <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Limpeza técnica de placas, drivers e quadros de comando</li>
+                <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Relatório fotográfico (RAT) ao final de cada visita</li>
+              </ul>
+            </div>
+            <button type="button" class="btn-gold btn-magnetic" data-open-quote>Solicitar orçamento de manutenção
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </button>
+          </div>
+
+          <div class="srv-block" data-reveal style="margin-top:clamp(3rem,6vw,5rem)">
+            <div class="srv-block__head">
+              <span class="srv-chip srv-chip--emergency"><svg aria-hidden="true"><use href="images/icons.svg#ic-emergencia"></use></svg></span>
+              <h2 class="srv-block__title">Emergência 24h, em até 30 minutos</h2>
+            </div>
+            <p class="srv-block__lead">Plantão técnico disponível 24 horas por dia, com tempo de resposta de até 30
+              minutos para qualquer chamado urgente. Diagnóstico imediato, RAT no mesmo dia e comunicação direta com o
+              síndico ou gestor via WhatsApp.</p>
+            <div class="stat-tiles">
+              <div class="stat-tile">
+                <div class="stat-tile__k">Tempo de resposta</div>
+                <div class="stat-tile__v">Até 30 min</div>
+              </div>
+              <div class="stat-tile">
+                <div class="stat-tile__k">Disponibilidade</div>
+                <div class="stat-tile__v">24h / 365 dias</div>
+              </div>
+            </div>
+            <div class="srv-block__actions">
+              <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+                target="_blank" rel="noopener noreferrer" class="btn-emergency btn-lg">
+                <span class="emergency-dot" aria-hidden="true"></span>Chamar plantão via WhatsApp
+              </a>
+              <a href="tel:+5571996526835" class="btn-ghost btn-lg">Ligar agora</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NORMAS + EPIs (LIGHT) -->
+      <section class="section panel panel--light" id="srv-normas">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="split split--top">
+            <div data-reveal>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Conformidade</p>
+              <h2 class="section-title">Normas que seguimos.</h2>
+              <p style="color:var(--c-ink-dim);margin-top:1.4rem;max-width:52ch;line-height:1.75">Toda execução é
+                conduzida em conformidade com as normas técnicas e regulamentadoras vigentes, sem atalhos.</p>
+              <ul class="pill-set" style="margin-top:1.8rem">
+                <li>ABNT NBR NM 207</li>
+                <li>ABNT NBR 16858-1</li>
+                <li>ABNT NBR 16858-2</li>
+                <li>ABNT NBR 16083</li>
+                <li>ABNT NBR ISO 4309</li>
+                <li>ABNT NBR 5410</li>
+                <li>NR-10</li>
+                <li>NR-12</li>
+                <li>NR-33</li>
+                <li>NR-35</li>
+                <li>LOTO (Lockout/Tagout)</li>
+              </ul>
+            </div>
+
+            <div data-reveal>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Equipe de campo</p>
+              <h2 class="section-title">Equipamentos e EPIs.</h2>
+              <p style="color:var(--c-ink-dim);margin:1.4rem 0 1.8rem;max-width:52ch;line-height:1.75">Cada técnico
+                UPTEC vai a campo equipado para trabalhar com segurança em eletricidade, altura e espaços confinados.</p>
+              <div class="feature-box">
+                <ul class="check-list">
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Capacete CA, óculos de proteção e protetor auricular</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Luvas técnicas e bota com CA</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Roupa NR-10 antichama para arco elétrico</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Cinto paraquedista com protetor lombar e talabarte duplo</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Detector de tensão e tensiômetro digital</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Multímetro categoria CAT</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA (GOLD/DARK) -->
+      <section class="cta-band panel panel--dark" id="srv-cta">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="cta-band__inner" data-reveal>
+            <div class="cta-band__shaft" aria-hidden="true"></div>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Pronto quando você estiver</p>
+            <h2 class="cta-band__title">Precisa de uma manutenção<br>de <span class="hero__gold">verdade?</span></h2>
+            <p class="cta-band__sub">Conte o tipo de serviço e a quantidade de elevadores. Nossa engenharia responde
+              rápido, com proposta técnica e comercial.</p>
+            <div class="cta-band__actions">
+              <button type="button" class="btn-gold btn-lg btn-magnetic" data-open-quote>Solicitar orçamento
+                <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </button>
+              <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+                target="_blank" rel="noopener noreferrer" class="btn-emergency btn-lg">
+                <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div id="page-condominios" class="page">
+
+      <!-- INNER HERO (DARK) -->
+      <section class="inner-hero panel panel--dark">
+        <div class="inner-hero__shaft anim-parallax" data-speed="5" aria-hidden="true">
+          <div class="illus-panel illus-panel--photo"><img src="images/uptec-cabine.png" alt="Cabine de elevador moderna em aço escovado com iluminação dourada"></div>
+        </div>
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <nav class="breadcrumb" aria-label="Trilha de navegação">
+            <a href="#home" data-page="home">Início</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span class="breadcrumb-current">Condomínios</span>
+          </nav>
+          <p class="kicker" data-reveal><span class="kicker-tick" aria-hidden="true"></span>Para síndicos e administradoras</p>
+          <h1 class="inner-hero__title" data-reveal>Para o síndico que<br>quer dormir tranquilo.</h1>
+          <p class="inner-hero__lead" data-reveal>Manutenção transparente, atendimento rápido e relatório fotográfico em
+            cada visita. O síndico acompanha tudo pelo App UPTEC, com cronograma anual de 12 manutenções e plantão 24h.</p>
+          <ul class="licit__pills" data-reveal>
+            <li>App UPTEC exclusivo</li>
+            <li>RAT em cada visita</li>
+            <li>Emergência em 30 min</li>
+            <li>Garantia 365 dias</li>
+          </ul>
+          <div class="inner-hero__actions" data-reveal>
+            <button type="button" class="btn-gold btn-magnetic" data-open-quote>Solicitar proposta
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </button>
+            <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+              target="_blank" rel="noopener noreferrer" class="btn-emergency">
+              <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- A DOR DO SINDICO (LIGHT, centered intro) -->
+      <section class="section panel panel--light" id="cond-dor">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="intro-center" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>A dor do síndico</p>
+            <h2 class="section-title">Quantas visitas você assinou<br>sem saber o que foi feito?</h2>
+            <p class="intro-center__p">Quantas vezes o elevador parou e a empresa demorou horas para chegar? Quantos
+              relatórios você recebeu com foto, data e histórico? A UPTEC nasceu para resolver exatamente isso.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- O QUE O CONDOMINIO RECEBE (DARK, split com foto) -->
+      <section class="section panel panel--dark" id="cond-recebe">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="split split--top">
+            <div class="split__copy" data-reveal>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>O que você recebe</p>
+              <h2 class="section-title">O que o condomínio<br>recebe da UPTEC.</h2>
+              <div class="recv-list" style="margin-top:2.2rem">
+                <div class="recv-item">
+                  <span class="recv-item__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-condominio"></use></svg></span>
+                  <div>
+                    <strong>App UPTEC exclusivo</strong>
+                    <p>O síndico acompanha todas as visitas, relatórios e chamados pelo aplicativo.</p>
+                  </div>
+                </div>
+                <div class="recv-item">
+                  <span class="recv-item__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg></span>
+                  <div>
+                    <strong>RAT e fotos antes e depois</strong>
+                    <p>Relatório por e-mail e WhatsApp após cada atendimento, com fotos do antes e depois em cada corretiva.</p>
+                  </div>
+                </div>
+                <div class="recv-item">
+                  <span class="recv-item__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-emergencia"></use></svg></span>
+                  <div>
+                    <strong>Emergência em 30 minutos</strong>
+                    <p>Plantão 24h, 365 dias por ano, com cronograma anual de 12 manutenções preventivas agendadas.</p>
+                  </div>
+                </div>
+                <div class="recv-item">
+                  <span class="recv-item__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg></span>
+                  <div>
+                    <strong>Garantia e equipe certificada</strong>
+                    <p>Garantia de 365 dias nos serviços e técnicos uniformizados, identificados e com EPIs completos.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <aside class="split__copy" data-reveal>
+              <figure class="illus-panel illus-panel--photo anim-parallax" data-speed="-4" style="margin-bottom:1.25rem">
+                <img src="images/uptec-tecnico.png" alt="Técnico da UPTEC inspecionando o quadro de comando na casa de máquinas">
+                <figcaption>Técnico UPTEC em manutenção preventiva</figcaption>
+              </figure>
+              <div class="quote-cta">
+                <h3>Solicite um orçamento</h3>
+                <p>Informe a quantidade de elevadores e o endereço do condomínio. Nossa equipe responde rápido com uma
+                  proposta personalizada.</p>
+                <div class="quote-cta__actions">
+                  <button type="button" class="btn-gold btn-magnetic" data-open-quote>Solicitar proposta agora
+                    <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+                  </button>
+                </div>
+                <ul class="pill-set" style="margin-top:1.6rem">
+                  <li>Salvador</li>
+                  <li>Região Metropolitana</li>
+                  <li>Todo o estado da Bahia</li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODALIDADES DE CONTRATO (LIGHT, tile-grid) -->
+      <section class="section panel panel--light" id="cond-modalidades">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Modalidades de contrato</p>
+            <h2 class="section-title">Escolha o plano<br>do seu condomínio.</h2>
+          </div>
+
+          <div class="tile-grid">
+            <article class="tile-card" data-reveal>
+              <span class="tile-card__k">Plano 01</span>
+              <h3>Preventiva Simples</h3>
+              <p>Indicado para condomínios com elevadores em bom estado. 12 manutenções preventivas anuais com RAT em
+                cada visita.</p>
+            </article>
+            <article class="tile-card" data-reveal>
+              <span class="tile-card__k">Plano 02</span>
+              <h3>Preventiva mais Corretiva inclusa</h3>
+              <p>Para quem quer previsibilidade no orçamento: preventiva e correção de falhas inclusas no contrato.</p>
+            </article>
+            <article class="tile-card tile-card--feature" data-reveal>
+              <span class="tile-card__k">Premium</span>
+              <h3>Full UPTEC</h3>
+              <p>Inclui modernização programada, peças e atendimento prioritário. A tranquilidade completa para o
+                síndico.</p>
+            </article>
+          </div>
+
+          <div class="inner-hero__actions" data-reveal style="margin-top:clamp(2rem,4vw,3rem)">
+            <button type="button" class="btn-gold btn-magnetic" data-open-quote>Solicitar proposta
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- CASE THYSSEN SUR (DARK) -->
+      <section class="section panel panel--dark case" id="cond-case">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Case real</p>
+            <h2 class="section-title">3 elevadores Thyssen Sûr,<br>15 paradas, fabricados em 2001.</h2>
+            <p class="section-head__note section-head__note--full">Quando a UPTEC chegou, encontrou um cenário crítico:
+              quadros de comando com oxidação acelerada, 3 mm de poeira acumulada em placas eletrônicas com risco grave
+              de incêndio, cabos de tração desfiados e desiguais, vazamento de óleo no motor e elevadores interditados
+              pela falta de manutenção da empresa anterior.</p>
+          </div>
+
+          <div class="case__grid">
+            <div class="case__visual" data-reveal>
+              <figure class="illus-panel illus-panel--wide illus-panel--photo anim-parallax" data-speed="-5">
+                <img src="images/uptec-quadro.png" alt="Quadro de comando antes e depois da modernização UPTEC">
+                <figcaption>Antes e depois do quadro de comando</figcaption>
+              </figure>
+            </div>
+
+            <div class="case__body" data-reveal>
+              <p class="case__lead">Em 5 dias úteis (28/05 a 01/06/2026), a equipe executou:</p>
+              <ul class="case__list">
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Limpeza técnica com contact cleaner e pincéis antiestáticos</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Parametrização completa do comando MCBRV</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Equalização de cabos com tensiômetro digital</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Substituição de cabos certificados no Elevador 01</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Reaperto de bornes, contatores e barramentos</li>
+                <li><svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Procedimento LOTO (Lockout/Tagout) conforme NR-10</li>
+              </ul>
+
+              <div class="case__results">
+                <div class="case__stat">
+                  <span class="case__stat-num">-70<span>%</span></span>
+                  <span class="case__stat-label">Ruído mecânico</span>
+                </div>
+                <div class="case__stat">
+                  <span class="case__stat-num case__stat-num--ok">Liberado</span>
+                  <span class="case__stat-label">Elevador 02, tecnicamente</span>
+                </div>
+              </div>
+
+              <p class="case__note">Relatório fotográfico antes e depois entregue ao cliente. Esse é o padrão UPTEC, e é
+                esse padrão que levamos para o seu condomínio.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA (GOLD/DARK) -->
+      <section class="cta-band panel panel--dark" id="cond-cta">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="cta-band__inner" data-reveal>
+            <div class="cta-band__shaft" aria-hidden="true"></div>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Pronto quando você estiver</p>
+            <h2 class="cta-band__title">Leve esse padrão para<br>o seu <span class="hero__gold">condomínio.</span></h2>
+            <p class="cta-band__sub">Informe a quantidade de elevadores e o endereço. Respondemos rápido com uma
+              proposta personalizada.</p>
+            <div class="cta-band__actions">
+              <button type="button" class="btn-gold btn-lg btn-magnetic" data-open-quote>Solicitar proposta
+                <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </button>
+              <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+                target="_blank" rel="noopener noreferrer" class="btn-emergency btn-lg">
+                <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div id="page-elevadores" class="page">
+
+      <!-- INNER HERO (DARK) -->
+      <section class="inner-hero panel panel--dark">
+        <div class="inner-hero__shaft anim-parallax" data-speed="5" aria-hidden="true">
+          <div class="illus-panel illus-panel--photo"><img src="images/uptec-cabine.png" alt="Cabine de elevador moderna em aço escovado com iluminação dourada"></div>
+        </div>
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <nav class="breadcrumb" aria-label="Trilha de navegação">
+            <a href="#home" data-page="home">Início</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span class="breadcrumb-current">Elevadores</span>
+          </nav>
+          <p class="kicker" data-reveal><span class="kicker-tick" aria-hidden="true"></span>Linha própria UPTEC</p>
+          <h1 class="inner-hero__title" data-reveal>Instalação, modernização<br>e multi-marcas.</h1>
+          <p class="inner-hero__lead" data-reveal>Linha própria fabricada em parceria com a STEP, projetada para
+            residências, prédios comerciais e edifícios institucionais. Modernizamos elevadores de qualquer marca e
+            idade, com adequação às ABNT NBR 16858-1 e 16858-2.</p>
+          <ul class="licit__pills" data-reveal>
+            <li>Residencial a arranha-céu</li>
+            <li>Acessibilidade NBR 9050</li>
+            <li>Multi-marcas</li>
+            <li>Projeto com ART</li>
+          </ul>
+          <div class="inner-hero__actions" data-reveal>
+            <a href="mailto:luiscordeiro@uptecelevadores.com" class="btn-gold btn-magnetic">Falar com a engenharia
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </a>
+            <button type="button" class="btn-ghost" data-open-quote>Solicitar orçamento</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- LINHA UPTEC (LIGHT, tile-grid) -->
+      <section class="section panel panel--light" id="elev-linha">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head section-head--split" data-reveal>
+            <div>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Linha UPTEC, elevadores próprios</p>
+              <h2 class="section-title">Para obras novas e<br>para modernizar o antigo.</h2>
+            </div>
+            <p class="section-head__note">Cada modelo é dimensionado por engenheiro, instalado conforme ABNT NBR NM 207,
+              com ART de instalação e treinamento da equipe do cliente.</p>
+          </div>
+
+          <div class="tile-grid">
+            <article class="tile-card" data-reveal>
+              <span class="tile-card__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-condominio"></use></svg></span>
+              <span class="tile-card__k">01 / Residencial</span>
+              <h3>UPTEC Residencial</h3>
+              <p>Até 8 paradas, capacidade de 4 a 8 passageiros, cabine personalizável.</p>
+            </article>
+            <article class="tile-card" data-reveal>
+              <span class="tile-card__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-empresa"></use></svg></span>
+              <span class="tile-card__k">02 / Comercial</span>
+              <h3>UPTEC Comercial</h3>
+              <p>Até 39 paradas, alto fluxo, cabine premium em aço inox.</p>
+            </article>
+            <article class="tile-card" data-reveal>
+              <span class="tile-card__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-shaft"></use></svg></span>
+              <span class="tile-card__k">03 / Arranha-céu</span>
+              <h3>UPTEC Arranha-céu</h3>
+              <p>Até 99 paradas, para edifícios de grande altura e alto desempenho.</p>
+            </article>
+            <article class="tile-card" data-reveal>
+              <span class="tile-card__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-construtora"></use></svg></span>
+              <span class="tile-card__k">04 / Carga</span>
+              <h3>UPTEC Carga</h3>
+              <p>Para galpões, lojas e indústrias, dimensionado para transporte de carga.</p>
+            </article>
+            <article class="tile-card" data-reveal>
+              <span class="tile-card__ic"><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg></span>
+              <span class="tile-card__k">05 / Acessibilidade</span>
+              <h3>UPTEC Acessibilidade</h3>
+              <p>Plataformas e elevadores adaptados à NBR 9050 para mobilidade reduzida.</p>
+            </article>
+            <article class="tile-card tile-card--feature" data-reveal>
+              <span class="tile-card__k">Sob consulta</span>
+              <h3>Fichas técnicas e fotos</h3>
+              <p>Fichas técnicas e fotos dos modelos disponíveis sob consulta.</p>
+              <button type="button" class="link-arrow" data-open-quote style="margin-top:0.8rem">Solicitar ficha técnica
+                <svg width="14" height="14" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODERNIZACAO DE EXISTENTES (DARK, split + check-list) -->
+      <section class="section panel panel--dark" id="elev-moderniza">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="split">
+            <div class="split__copy" data-reveal>
+              <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Modernização de existentes</p>
+              <h2 class="section-title">Modernizamos qualquer<br>marca e idade.</h2>
+              <p>Atualização tecnológica completa, com adequação às ABNT NBR 16858-1 e 16858-2, sem necessidade de troca
+                da estrutura do poço. Mais segurança, mais conforto e menos chamados.</p>
+              <div class="inner-hero__actions" style="margin-top:2rem">
+                <button type="button" class="btn-gold btn-magnetic" data-open-quote>Solicitar avaliação técnica
+                  <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+                </button>
+              </div>
+            </div>
+            <div data-reveal>
+              <div class="feature-box">
+                <h3 class="feature-box__title">O que atualizamos</h3>
+                <ul class="check-list" style="grid-template-columns:1fr">
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Quadro de comando microprocessado e parametrizável</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Operadores de portas, de mecânico para automático</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Cabines, com revestimento, iluminação LED, espelho e corrimão</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Botoeiras com visual, braille e sonoro</li>
+                  <li><svg aria-hidden="true"><use href="images/icons.svg#ic-check"></use></svg>Sistemas de tração e freio</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MULTI-MARCAS + COMPONENTES (LIGHT) -->
+      <section class="section panel panel--light" id="elev-marcas">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="section-head" data-reveal>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Multi-marcas</p>
+            <h2 class="section-title">Manutenção, modernização<br>e peças para qualquer marca.</h2>
+          </div>
+
+          <ul class="pill-set" data-reveal style="margin-bottom:2.5rem">
+            <li>Thyssen / ThyssenKrupp</li>
+            <li>Atlas Schindler</li>
+            <li>Otis</li>
+            <li>Schindler</li>
+            <li>Villares</li>
+            <li>Sûr (linha Thyssen)</li>
+            <li>Outras marcas sob consulta</li>
+          </ul>
+
+          <div class="feature-box" data-reveal style="max-width:74ch">
+            <h3 class="feature-box__title">Componentes e fornecedores</h3>
+            <p style="color:var(--c-ink-dim);line-height:1.75;max-width:none">Trabalhamos com motores Eberle, drivers
+              ThyssenKrupp e Semikron, cabos certificados conforme ABNT NBR ISO 4309 e óleos lubrificantes especificados
+              pelo fabricante.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA (GOLD/DARK) -->
+      <section class="cta-band panel panel--dark" id="elev-cta">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="cta-band__inner" data-reveal>
+            <div class="cta-band__shaft" aria-hidden="true"></div>
+            <p class="kicker"><span class="kicker-tick" aria-hidden="true"></span>Engenharia em até 48h</p>
+            <h2 class="cta-band__title">Quer um orçamento<br>de <span class="hero__gold">elevador?</span></h2>
+            <p class="cta-band__sub">Envie o projeto ou as informações do equipamento atual e nossa engenharia responde
+              em até 48h.</p>
+            <div class="cta-band__actions">
+              <a href="mailto:luiscordeiro@uptecelevadores.com" class="btn-gold btn-lg btn-magnetic">
+                <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+                luiscordeiro@uptecelevadores.com
+              </a>
+              <button type="button" class="btn-ghost btn-lg" data-open-quote>Solicitar orçamento</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <div id="page-contato" class="page">
+
+      <!-- INNER HERO (DARK) -->
+      <section class="inner-hero panel panel--dark">
+        <div class="inner-hero__shaft anim-parallax" data-speed="5" aria-hidden="true">
+          <div class="illus-panel"><img src="images/illus-building.svg" alt=""></div>
+        </div>
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <nav class="breadcrumb" aria-label="Trilha de navegação">
+            <a href="#home" data-page="home">Início</a>
+            <span class="breadcrumb-sep" aria-hidden="true">/</span>
+            <span class="breadcrumb-current">Contato</span>
+          </nav>
+          <p class="kicker" data-reveal><span class="kicker-tick" aria-hidden="true"></span>Fale com a engenharia</p>
+          <h1 class="inner-hero__title" data-reveal>Resposta rápida,<br>sem burocracia.</h1>
+          <p class="inner-hero__lead" data-reveal>Emergência 24h com atendimento em até 30 minutos. Solicite um orçamento,
+            fale no WhatsApp ou ligue direto para a nossa equipe técnica.</p>
+          <div class="inner-hero__actions" data-reveal>
+            <button type="button" class="btn-gold btn-magnetic" data-open-quote>Solicitar orçamento
+              <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+            </button>
+            <a href="https://wa.me/5571996526835?text=Emerg%C3%AAncia%20-%20preciso%20de%20atendimento%20no%20elevador"
+              target="_blank" rel="noopener noreferrer" class="btn-emergency">
+              <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTATO (DARK, grid: opener + dados) -->
+      <section class="section panel panel--dark" id="contato-main">
+        <div class="mx-auto max-w-shell px-6 lg:px-10">
+          <div class="contact-grid">
+
+            <!-- COLUNA: abrir orçamento + canais -->
+            <div data-reveal>
+              <div class="quote-cta">
+                <p class="kicker" style="margin-bottom:1rem"><span class="kicker-tick" aria-hidden="true"></span>Orçamento em minutos</p>
+                <h3>Conte o que o seu elevador precisa.</h3>
+                <p>Abrimos um formulário rápido para mapear o problema, a quantidade de elevadores e a localização. Em
+                  seguida, a engenharia retorna com a proposta.</p>
+                <div class="quote-cta__actions">
+                  <button type="button" class="btn-gold btn-lg btn-magnetic" data-open-quote>Solicitar orçamento
+                    <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-arrow-right"></use></svg>
+                  </button>
+                </div>
+              </div>
+
+              <div class="srv-block__actions" style="margin-top:1.5rem">
+                <a href="https://wa.me/5571996526835?text=Ol%C3%A1%2C%20gostaria%20de%20um%20or%C3%A7amento."
+                  target="_blank" rel="noopener noreferrer" class="btn-ghost btn-lg">
+                  <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-whatsapp"></use></svg>
+                  Chamar no WhatsApp agora
+                </a>
+                <a href="tel:+5571996526835" class="btn-ghost btn-lg">
+                  <svg width="18" height="18" aria-hidden="true"><use href="images/icons.svg#ic-phone"></use></svg>
+                  (71) 99652-6835
+                </a>
+              </div>
+            </div>
+
+            <!-- COLUNA: info + dados da empresa -->
+            <aside class="contact-aside" data-reveal>
+              <div class="info-card">
+                <h3 class="info-card__title">Informações de contato</h3>
+                <div class="info-list">
+                  <div class="info-row">
+                    <svg aria-hidden="true"><use href="images/icons.svg#ic-shaft"></use></svg>
+                    <span>Av. Tancredo Neves, 3343, Bloco B, Sala 1009/10<br>Caminho das Árvores, Salvador, BA, CEP 41.820-021</span>
+                  </div>
+                  <div class="info-row">
+                    <svg aria-hidden="true"><use href="images/icons.svg#ic-phone"></use></svg>
+                    <a href="tel:+5571996526835">(71) 99652-6835</a>
+                  </div>
+                  <div class="info-row">
+                    <svg aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg>
+                    <a href="mailto:contato@uptecelevadores.com">contato@uptecelevadores.com</a>
+                  </div>
+                  <div class="info-row">
+                    <svg aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg>
+                    <a href="mailto:licitacoes@uptecelevadores.com">licitacoes@uptecelevadores.com</a>
+                  </div>
+                  <div class="info-row">
+                    <svg aria-hidden="true"><use href="images/icons.svg#ic-rat"></use></svg>
+                    <a href="mailto:luiscordeiro@uptecelevadores.com">luiscordeiro@uptecelevadores.com</a>
+                  </div>
+                  <div class="info-row">
+                    <svg aria-hidden="true"><use href="images/icons.svg#ic-emergencia"></use></svg>
+                    <span>Plantão 24h, 365 dias, emergência em até 30 min</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="data-card">
+                <p class="data-card__k">Dados da empresa</p>
+                <div class="data-rows">
+                  <div class="data-row"><span class="data-row__k">Razão Social</span><span class="data-row__v">UPTEC Elevadores Ltda.</span></div>
+                  <div class="data-row"><span class="data-row__k">CNPJ</span><span class="data-row__v data-row__v--mono">64.753.094/0001-52</span></div>
+                  <div class="data-row"><span class="data-row__k">CREA-BA</span><span class="data-row__v data-row__v--mono">0010441166</span></div>
+                  <div class="data-row"><span class="data-row__k">Resp. Técnico</span><span class="data-row__v">Eng. Milton Jesus dos Santos, CREA-BA 3000129974</span></div>
+                  <div class="data-row"><span class="data-row__k">Eng. Responsável</span><span class="data-row__v">Eng. Gilva Teixeira dos Santos, CREA-BA 3000129975</span></div>
+                </div>
+              </div>
+            </aside>
+
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <!-- ============================================================ FOOTER (shared, DARK) ============================================================ -->
+  <footer class="site-footer panel panel--dark" id="contato-footer">
+    <div class="mx-auto max-w-shell px-6 lg:px-10">
+      <div class="site-footer__top">
+        <div class="site-footer__brand">
+          <a href="#home" data-page="home" class="site-footer__brandlink" aria-label="UPTEC Elevadores, início">
+            <img src="images/logo-uptec-t.png" alt="" class="site-footer__logo" width="44" height="44">
+            <span class="site-nav__wordmark">
+              <span class="site-nav__name">UPTEC</span>
+              <span class="site-nav__tagline">Elevadores</span>
+            </span>
+          </a>
+          <p class="site-footer__desc">Manutenção, modernização e instalação de elevadores com engenharia responsável,
+            transparência e RAT com foto em cada visita, para condomínios, empresas e órgãos públicos em Salvador e em
+            todo o estado da Bahia.</p>
+          <span class="status-dot"><span class="status-dot__pulse" aria-hidden="true"></span>Plantão 24h, 365 dias</span>
+          <div class="site-footer__cta">
+            <button type="button" class="btn-gold btn-sm" data-open-quote>Solicitar orçamento</button>
+            <a href="https://wa.me/5571996526835" target="_blank" rel="noopener noreferrer" class="btn-emergency btn-sm">
+              <span class="emergency-dot" aria-hidden="true"></span>Emergência 24h</a>
+          </div>
+        </div>
+
+        <div class="site-footer__col">
+          <p class="site-footer__col-title">Contato</p>
+          <ul class="site-footer__list">
+            <li><a href="tel:+5571996526835">(71) 99652-6835</a></li>
+            <li><a href="mailto:contato@uptecelevadores.com">contato@uptecelevadores.com</a></li>
+            <li><a href="mailto:licitacoes@uptecelevadores.com">licitacoes@uptecelevadores.com</a></li>
+            <li><a href="mailto:luiscordeiro@uptecelevadores.com">luiscordeiro@uptecelevadores.com</a></li>
+          </ul>
+        </div>
+
+        <div class="site-footer__col">
+          <p class="site-footer__col-title">Endereço</p>
+          <address class="site-footer__addr">
+            Av. Tancredo Neves, 3343, Bloco B,<br>Sala 1009/10, Caminho das Árvores,<br>Salvador, BA, CEP 41.820-021
+          </address>
+          <p class="site-footer__col-title site-footer__col-title--mt">Engenharia responsável</p>
+          <p class="site-footer__eng">Eng. Milton Jesus dos Santos, CREA-BA 3000129974<br>Eng. Gilva Teixeira dos
+            Santos, CREA-BA 3000129975</p>
+        </div>
+      </div>
+
+      <div class="site-footer__legal">
+        <p class="site-footer__data">UPTEC Elevadores Ltda. <span>/</span> CNPJ 64.753.094/0001-52 <span>/</span>
+          CREA-BA 0010441166</p>
+        <p class="site-footer__copy">Copyright 2026 UPTEC Elevadores Ltda. Plantão 24h, 365 dias, atendimento em até 30
+          min.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================ QUOTE MODAL (shared) ============================================================ -->
+  <div class="quote-modal" id="quote-modal" aria-hidden="true">
+    <div class="quote-modal__backdrop" data-close-quote></div>
+    <div class="quote-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="quote-modal-title">
+      <div class="quote-modal__head">
+        <div class="quote-modal__brand">
+          <img src="images/logo-uptec-t.png" alt="UPTEC Elevadores" class="h-8 w-auto" width="96" height="32">
+          <span id="quote-modal-title" class="quote-modal__title">Solicitar orçamento</span>
+        </div>
+        <button type="button" class="quote-modal__close" data-close-quote aria-label="Fechar">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="quote-modal__body">
+        <div id="lead-form-root"></div>
+        <noscript>
+          <p class="quote-modal__noscript">Ative o JavaScript ou fale direto no
+            <a href="https://wa.me/5571996526835" target="_blank" rel="noopener noreferrer">WhatsApp (71) 99652-6835</a>.
+          </p>
+        </noscript>
+      </div>
+    </div>
+  </div>
+
+  <!-- noise filter source for grain -->
+  <svg style="position:absolute;width:0;height:0" aria-hidden="true">
+    <filter id="grainFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+      <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0" />
+    </filter>
+  </svg>
+
+  <!-- ============================================================ LIBS (deferred) ============================================================ -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- conversational lead form (self-mounts into #lead-form-root) -->
+  <script defer src="form.js"></script>
+
+  <!-- ============================================================ ROUTING + REVEAL + COUNTERS + MODAL (external, robust, no Lenis) ============================================================ -->
+  <script defer src="site.js"></script>
+
+  <!-- ============================================================ AMBIENT EFFECTS (cursor follower, glow cards, grid ripple) ============================================================ -->
+  <script defer src="effects.js"></script>
+</body>
+
+</html>
